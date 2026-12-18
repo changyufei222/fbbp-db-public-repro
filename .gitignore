@@ -1,0 +1,14 @@
+# Manuscript, artwork, and local submission materials are excluded from the data release.
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.svg
